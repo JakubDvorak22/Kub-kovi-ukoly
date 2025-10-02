@@ -1,0 +1,24 @@
+﻿  auto.cpp
+C:\Users\dvora311\source\repos\cviceni_03\cviceni_03\auto.cpp(9,63): error C1075: {: Nenašel se žádný odpovídající token.
+  main.cpp
+C:\Users\dvora311\source\repos\cviceni_03\cviceni_03\main.cpp(40,26): error C2039: nastartuj není členem: Auto.
+      C:\Users\dvora311\source\repos\cviceni_03\cviceni_03\Auto.h(8,7):
+      viz deklarace: Auto
+  
+C:\Users\dvora311\source\repos\cviceni_03\cviceni_03\main.cpp(44,26): error C2039: chcipniMotor není členem: Auto.
+      C:\Users\dvora311\source\repos\cviceni_03\cviceni_03\Auto.h(8,7):
+      viz deklarace: Auto
+  
+C:\Users\dvora311\source\repos\cviceni_03\cviceni_03\main.cpp(50,30): error C2660: Auto::zaradStupen: Pro funkci nejde používat 1 argumentů.
+      C:\Users\dvora311\source\repos\cviceni_03\cviceni_03\Auto.h(12,10):
+      viz deklarace: Auto::zaradStupen
+      C:\Users\dvora311\source\repos\cviceni_03\cviceni_03\main.cpp(50,30):
+      při pokusu o shodu se seznamem argumentů (int)
+  
+C:\Users\dvora311\source\repos\cviceni_03\cviceni_03\main.cpp(100,33): error C2660: Motorka::zaradStupen: Pro funkci nejde používat 1 argumentů.
+      C:\Users\dvora311\source\repos\cviceni_03\cviceni_03\Motorka.h(12,10):
+      viz deklarace: Motorka::zaradStupen
+      C:\Users\dvora311\source\repos\cviceni_03\cviceni_03\main.cpp(100,33):
+      při pokusu o shodu se seznamem argumentů (int)
+  
+  Generování kódu...
